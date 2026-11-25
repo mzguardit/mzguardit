@@ -21,7 +21,7 @@
 
 | Era | Domain | Project | Description |
 | :--- | :--- | :--- | :--- |
-| **2026** | **Anonymous Tunneling** | [`aurelia`](https://github.com/mzguardit/aurelia) | High-performance system-wide Tor VPN client with Wintun, WFP fail-closed kill switch & MapDNS. |
+| **2026** | **Anonymous Tunneling** | [`aurelia`](https://github.com/mzguardit/aurelia) | High-performance system-wide Tor VPN with Wintun, Turbo Boost, 198.18.0.0/15 Fake-IP & Stealth Shield. |
 | **2026** | **Endpoint & AI** | [`MZGuard_core`](https://github.com/mzguardit/MZGuard_core) | Core AI-powered behavioral protection engine for Windows Zero Trust. |
 | **2026** | **Kernel Defense** | [`kernel_blocker`](https://github.com/mzguardit/kernel_blocker) | Low-level Windows kernel blocker for unauthorized execution & drivers. |
 | **2025** | **Offensive / AppSec** | [`reqon`](https://github.com/mzguardit/reqon) | High-performance HTTP interception proxy & security assessment suite. |
