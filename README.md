@@ -21,6 +21,7 @@
 
 | Era | Domain | Project | Description |
 | :--- | :--- | :--- | :--- |
+| **2026** | **Anonymous Tunneling** | [`aurelia`](https://github.com/mzguardit/aurelia) | High-performance system-wide Tor VPN client with Wintun, WFP fail-closed kill switch & MapDNS. |
 | **2026** | **Endpoint & AI** | [`MZGuard_core`](https://github.com/mzguardit/MZGuard_core) | Core AI-powered behavioral protection engine for Windows Zero Trust. |
 | **2026** | **Kernel Defense** | [`kernel_blocker`](https://github.com/mzguardit/kernel_blocker) | Low-level Windows kernel blocker for unauthorized execution & drivers. |
 | **2025** | **Offensive / AppSec** | [`reqon`](https://github.com/mzguardit/reqon) | High-performance HTTP interception proxy & security assessment suite. |
@@ -42,5 +43,7 @@
 [2010] -- Secure Wipe       : Forensic file & free-space sanitization (DoD 5220.22-M / Gutmann 35-pass)
 [2024] -- Rivo & RecoverPro : System hygiene & read-only NTFS/FAT/exFAT forensic disk carving
 [2025] -- Spectra & reqon   : Per-process firewall, HTTP security proxy & SecurePass360 Pro vault
+[2026] -- Aurelia VPN       : System-wide Tor VPN via Wintun L3 TUN, WFP pre-boot kill switch & MapDNS
 [2026] -- MZGuard ZeroTrust : MZGuard_core AI behavioral engine & Ring-0 kernel_blocker
 [NEXT] -- Enterprise EDR    : Autonomous telemetry & kernel-level exploit defense
+```
