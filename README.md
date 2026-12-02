@@ -34,6 +34,3 @@ Principal Architect: **Vincenzo Chieppa** · [`enzo@mzguard.com`](mailto:enzo@mz
 | **2006** | Network Inspection | [`TCPEye`](https://github.com/mzguardit/TCPEye) | Real-time Windows TCP/UDP socket monitor with native WFP firewall (v3.0). |
 
 ---
-
-**Domains:** `cyberadvising.com` (B2B Advisory & Audits) · `mzguard.com` (Endpoint & Kernel Defense) · `exploitfinder.com` (Vulnerability Research) · `torionvpn.com` (Tor Tunneling) · `softedition.com` (Legacy Windows Utilities, est. 2006).  
-**Integrity:** Open-core repositories & SHA-256 verified releases · Security inquiries: `enzo@mzguard.com`
