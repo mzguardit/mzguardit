@@ -1,36 +1,35 @@
 <div align="center">
 
-<!-- Se crei anche banner.svg nel repo, togli i commenti dalla riga sotto -->
-<!-- <img src="./banner.svg" width="100%" alt="MZGuard & CyberAdvising" /> -->
+<!-- <img src="./banner.svg" width="100%" alt="Vincenzo Chieppa · Security Engineering" /> -->
 
-# MZGuard · CyberAdvising
-**Windows Security Engineering · Ring-0 Kernel Defense · Digital Forensics (2006–2026)**  
-Principal Architect: **Vincenzo Chieppa** · [`enzo@mzguard.com`](mailto:enzo@mzguard.com)
+# Vincenzo Chieppa · Security Engineering
+**Offensive Tooling · Network Privacy · Windows Kernel Defense (2006–2026)**  
+Principal Architect at **CyberAdvising** & **ExploitFinder** · [`enzo@mzguard.com`](mailto:enzo@mzguard.com)
 
-[![cyberadvising.com](https://img.shields.io/badge/cyberadvising.com-0f172a?style=flat-square&logo=shield&logoColor=38bdf8)](https://cyberadvising.com/)
-[![mzguard.com](https://img.shields.io/badge/mzguard.com-0f172a?style=flat-square&logo=windows&logoColor=38bdf8)](https://mzguard.com/)
-[![exploitfinder.com](https://img.shields.io/badge/exploitfinder.com-0f172a?style=flat-square&logo=hackthebox&logoColor=38bdf8)](https://exploitfinder.com/)
-[![torionvpn.com](https://img.shields.io/badge/torionvpn.com-0f172a?style=flat-square&logo=torproject&logoColor=38bdf8)](https://torionvpn.com/)
-[![softedition.com](https://img.shields.io/badge/softedition.com-0f172a?style=flat-square)](https://www.softedition.com/)
+[![ExploitFinder](https://img.shields.io/badge/ExploitFinder-0f172a?style=flat-square&logo=hackthebox&logoColor=38bdf8)](https://exploitfinder.com/)
+[![CyberAdvising](https://img.shields.io/badge/CyberAdvising-0f172a?style=flat-square&logo=cloudflare&logoColor=38bdf8)](https://cyberadvising.com/)
+[![Torion VPN](https://img.shields.io/badge/Torion_VPN-0f172a?style=flat-square&logo=torproject&logoColor=38bdf8)](https://torionvpn.com/)
+[![MZGuard](https://img.shields.io/badge/MZGuard-0f172a?style=flat-square&logo=securityscorecard&logoColor=38bdf8)](https://mzguard.com/)
 
 </div>
 
 ---
 
-### Security Engineering & Tooling Ecosystem
+### Core Security Products & Open Tooling
 
-| Era | Division | Project | Architecture & Focus |
+| Domain | Project | Architecture & Focus | Access |
 | :--- | :--- | :--- | :--- |
-| **2026** | Endpoint & IDS | [`MZGuard_core`](https://github.com/mzguardit/MZGuard_core) | Open-core behavioral IDS/EDR engine for Windows with YARA integration. |
-| **2026** | Kernel Defense | [`kernel_blocker`](https://github.com/mzguardit/kernel_blocker) | Ring-0 Windows kernel driver blocking unauthorized execution & drivers. |
-| **2026** | Anonymous VPN | [`Torion (aurelia)`](https://github.com/mzguardit/aurelia) | System-wide Tor VPN (Wintun L3 TUN, `198.18.0.0/15` Fake-IP, WFP kill switch). |
-| **2025** | AppSec / Offensive | [`reqon`](https://github.com/mzguardit/reqon) | High-performance HTTP interception proxy & web security assessment suite. |
-| **2025** | Network Security | [`Spectra`](https://github.com/mzguardit/Spectra) | Per-process Windows network monitor and WFP connection controller. |
-| **2025** | Credential Security | [`SecurePass360-Pro`](https://github.com/mzguardit/SecurePass360-Pro) | Anti-infostealer Windows password vault with Just-In-Time memory decryption. |
-| **2024** | Digital Forensics | [`RecoverPro`](https://github.com/mzguardit/RecoverPro) | Read-only forensic disk acquisition & file carving (NTFS/FAT/exFAT). |
-| **2024** | System Hygiene | [`RivoCleaner`](https://github.com/mzguardit/RivoCleaner) | Windows artifact cleaner, smart uninstaller & registry snapshot backup. |
-| **2010** | Sanitization | [`Secure-Wipe`](https://github.com/mzguardit/Secure-Wipe) | Forensic file & free-space shredder (DoD 5220.22-M, Gutmann 35-pass). |
-| **2009** | Browser Privacy | [`Browser-Cleaner`](https://github.com/mzguardit/Browser-Cleaner) | Multi-browser trace sanitizer and adware/extension cleanup utility. |
-| **2006** | Network Inspection | [`TCPEye`](https://github.com/mzguardit/TCPEye) | Real-time Windows TCP/UDP socket monitor with native WFP firewall (v3.0). |
+| **AppSec / Offensive** | **REQON Desktop Suite** | High-speed Go HTTP/HTTPS intercept proxy with native OS PID attribution, YARA secrets scanner & local AI agents. | [Download / Specs](https://exploitfinder.com/en/reqon.html) |
+| **Network Privacy** | **Torion VPN** | System-wide Tor tunneling (C11 engine, Wintun L3 TUN, Conflux multi-path, fail-closed WFP / `nftables` kill switch). | [torionvpn.com](https://torionvpn.com/) |
+| **Network Defense** | **Spectra** | Real-time per-process Windows network monitor, 24h traffic telemetry & persistent Windows Firewall controller. | [mzguard.com/spectra](https://mzguard.com/spectra) |
+| **Credential Security** | **SecurePass360** | Anti-infostealer Windows vault keeping credentials outside browser storage with Just-In-Time memory decryption. | [mzguard.com/securepass360](https://mzguard.com/securepass360) |
+| **Endpoint & IDS** | **MZGuard Core** | Open-core behavioral IDS/EDR engine for Windows with YARA detection rules. | [`mzguardit/MZGuard_core`](https://github.com/mzguardit/MZGuard_core) |
+| **Kernel Defense** | **Kernel Blocker** | Ring-0 Windows kernel driver blocking unauthorized execution & untrusted drivers. | [`mzguardit/kernel_blocker`](https://github.com/mzguardit/kernel_blocker) |
 
 ---
+
+### Security Advisory & Assessments
+
+* **Vulnerability Assessment & Penetration Testing (Web, API, Network):** [ExploitFinder](https://exploitfinder.com/) · [CyberAdvising](https://cyberadvising.com/)
+* **Compliance & Risk Engineering:** NIS2, ISO 27001, GDPR Art. 32 & Technical Remediation
+* **Direct Contact:** [`enzo@mzguard.com`](mailto:enzo@mzguard.com)
