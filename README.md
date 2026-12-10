@@ -1,4 +1,7 @@
-![AI Exploit Hunter](./ai-exploit-hunter.svg)
+<p align="center">
+  <img src="./ai-exploit-hunter.svg" alt="AI Exploit Hunter" />
+</p>
+
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 285" width="860" height="285" role="img" aria-label="ExploitFinder AI Bug &amp; Exploit Detection">
   <defs>
     <linearGradient id="aiLaser" x1="0%" y1="0%" x2="0%" y2="100%">
